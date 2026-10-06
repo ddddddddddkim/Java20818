@@ -1,0 +1,11 @@
+package ai0922;
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+
+public class LAB_AddLineNumber {
+    public static void main(String[] args) {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+    }
+}
