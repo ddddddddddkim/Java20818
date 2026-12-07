@@ -1,55 +1,55 @@
-package ai1027;
-
-import center.SetFrame;
-
-import javax.swing.*;
-import java.awt.*;
-import java.awt.event.MouseEvent;
-import java.awt.event.MouseListener;
-
-public class MouseEventTest extends JFrame {
-    JPanel panel = new JPanel();
-    JButton btn = new JButton("버튼");
-    JLabel lbl = new JLabel();
-
-    public MouseEventTest(){
-        panel.add(btn);
-        add(panel);
-        add(lbl, BorderLayout.SOUTH);
-
-        btn.addMouseListener(btnMouseListener);
-
-        SetFrame.setFrame(this, "MouseEvent Programming", 300, 300);
-    }
-
-    MouseListener btnMouseListener = new MouseListener() {
-        @Override
-        public void mouseClicked(MouseEvent e) {
-            lbl.setText("버튼에 마우스가 클릭됨");
-        }
-
-        @Override
-        public void mousePressed(MouseEvent e) {
-            lbl.setText("버튼에 마우스가 눌림");
-        }
-
-        @Override
-        public void mouseReleased(MouseEvent e) {
-            lbl.setText("버튼에서 마우스가 떼어짐");
-        }
-
-        @Override
-        public void mouseEntered(MouseEvent e) {
-            lbl.setText("버튼에 마우스가 들어옴");
-        }
-
-        @Override
-        public void mouseExited(MouseEvent e) {
-            lbl.setText("버튼에서 마우스가 나감");
-        }
-    };
-
-    public static void main(String[] args) {
-        new MouseEventTest();
-    }
-}
+//package ai1027;
+//
+//import center.SetFrame;
+//
+//import javax.swing.*;
+//import java.awt.*;
+//import java.awt.event.MouseEvent;
+//import java.awt.event.MouseListener;
+//
+//public class MouseEventTest extends JFrame {
+//    JPanel panel = new JPanel();
+//    JButton btn = new JButton("버튼");
+//    JLabel lbl = new JLabel();
+//
+//    public MouseEventTest(){
+//        panel.add(btn);
+//        add(panel);
+//        add(lbl, BorderLayout.SOUTH);
+//
+//        btn.addMouseListener(btnMouseListener);
+//
+//        SetFrame.setFrame(this, "MouseEvent Programming", 300, 300);
+//    }
+//
+//    MouseListener btnMouseListener = new MouseListener() {
+//        @Override
+//        public void mouseClicked(MouseEvent e) {
+//            lbl.setText("버튼에 마우스가 클릭됨");
+//        }
+//
+//        @Override
+//        public void mousePressed(MouseEvent e) {
+//            lbl.setText("버튼에 마우스가 눌림");
+//        }
+//
+//        @Override
+//        public void mouseReleased(MouseEvent e) {
+//            lbl.setText("버튼에서 마우스가 떼어짐");
+//        }
+//
+//        @Override
+//        public void mouseEntered(MouseEvent e) {
+//            lbl.setText("버튼에 마우스가 들어옴");
+//        }
+//
+//        @Override
+//        public void mouseExited(MouseEvent e) {
+//            lbl.setText("버튼에서 마우스가 나감");
+//        }
+//    };
+//
+//    public static void main(String[] args) {
+//        new MouseEventTest();
+//    }
+//}

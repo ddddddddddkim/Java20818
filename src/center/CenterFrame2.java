@@ -1,4 +1,4 @@
-package center;
+package book_management.view.center;
 
 import java.awt.*;
 
@@ -17,4 +17,3 @@ public class CenterFrame2 {
         return location;
     }
 }
-
